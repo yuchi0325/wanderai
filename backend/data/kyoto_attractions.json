@@ -1,0 +1,827 @@
+[
+ {
+  "id": "fushimi_inari",
+  "name": "伏見稻荷大社",
+  "name_ja": "伏見稲荷大社",
+  "area": "伏見",
+  "category": [
+   "歷史文化",
+   "自然景觀",
+   "拍照"
+  ],
+  "lat": 34.9671,
+  "lng": 135.7727,
+  "duration_min": 120,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "早晨",
+  "description": "以千本鳥居聞名的稻荷神社總本社，朱紅色鳥居沿稻荷山綿延。",
+  "tip": "清晨 8 點前人潮最少，走到四之辻即可眺望京都市區。"
+ },
+ {
+  "id": "kiyomizu",
+  "name": "清水寺",
+  "name_ja": "清水寺",
+  "area": "東山",
+  "category": [
+   "歷史文化",
+   "拍照"
+  ],
+  "lat": 34.9949,
+  "lng": 135.785,
+  "duration_min": 90,
+  "price_jpy": 500,
+  "open": "06:00",
+  "close": "18:00",
+  "best_time": "早晨",
+  "description": "世界遺產，懸空木造「清水舞台」可俯瞰東山景色。",
+  "tip": "參拜後順著二年坂、三年坂下山最順路。"
+ },
+ {
+  "id": "sannenzaka",
+  "name": "二年坂・三年坂",
+  "name_ja": "二年坂・三年坂",
+  "area": "東山",
+  "category": [
+   "購物",
+   "歷史文化",
+   "美食",
+   "拍照"
+  ],
+  "lat": 34.9963,
+  "lng": 135.7808,
+  "duration_min": 60,
+  "price_jpy": 0,
+  "open": "09:00",
+  "close": "18:00",
+  "best_time": "上午",
+  "description": "石板坡道兩側保留町家建築，聚集和菓子、陶器與紀念品店。",
+  "tip": "坡道多石階，建議穿好走的鞋。"
+ },
+ {
+  "id": "yasaka",
+  "name": "八坂神社",
+  "name_ja": "八坂神社",
+  "area": "祇園",
+  "category": [
+   "歷史文化"
+  ],
+  "lat": 35.0036,
+  "lng": 135.7785,
+  "duration_min": 40,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "傍晚",
+  "description": "祇園祭的主祭神社，夜晚點燈的西樓門十分醒目。",
+  "tip": "與祇園、花見小路相鄰，適合安排在傍晚。"
+ },
+ {
+  "id": "hanamikoji",
+  "name": "祇園花見小路",
+  "name_ja": "花見小路通",
+  "area": "祇園",
+  "category": [
+   "歷史文化",
+   "拍照"
+  ],
+  "lat": 35.0025,
+  "lng": 135.775,
+  "duration_min": 45,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "傍晚",
+  "description": "京都最具代表性的花街，茶屋與料亭林立。",
+  "tip": "私人巷弄禁止拍照，請留意告示。"
+ },
+ {
+  "id": "kodaiji",
+  "name": "高台寺",
+  "name_ja": "高台寺",
+  "area": "東山",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 35.0005,
+  "lng": 135.781,
+  "duration_min": 60,
+  "price_jpy": 600,
+  "open": "09:00",
+  "close": "17:30",
+  "best_time": "下午",
+  "description": "豐臣秀吉正室寧寧所建，以枯山水庭園與竹林小徑著稱。",
+  "tip": "春秋季有夜間點燈。"
+ },
+ {
+  "id": "kinkakuji",
+  "name": "金閣寺",
+  "name_ja": "鹿苑寺",
+  "area": "北山",
+  "category": [
+   "歷史文化",
+   "拍照"
+  ],
+  "lat": 35.0394,
+  "lng": 135.7292,
+  "duration_min": 60,
+  "price_jpy": 500,
+  "open": "09:00",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "外覆金箔的舍利殿倒映在鏡湖池上，是京都代表景觀。",
+  "tip": "晴天上午光線最適合拍攝金閣倒影。"
+ },
+ {
+  "id": "ryoanji",
+  "name": "龍安寺",
+  "name_ja": "龍安寺",
+  "area": "北山",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 35.0345,
+  "lng": 135.7182,
+  "duration_min": 50,
+  "price_jpy": 600,
+  "open": "08:00",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "以十五顆石頭構成的枯山水石庭，是禪意美學代表。",
+  "tip": "與金閣寺步行約 20 分鐘，可串聯。"
+ },
+ {
+  "id": "kitano",
+  "name": "北野天滿宮",
+  "name_ja": "北野天満宮",
+  "area": "北山",
+  "category": [
+   "歷史文化"
+  ],
+  "lat": 35.0312,
+  "lng": 135.7351,
+  "duration_min": 45,
+  "price_jpy": 0,
+  "open": "07:00",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "祭祀學問之神菅原道真，考生必訪，初春梅花盛開。",
+  "tip": "每月 25 日有天神市集。"
+ },
+ {
+  "id": "arashiyama_bamboo",
+  "name": "嵐山竹林小徑",
+  "name_ja": "竹林の小径",
+  "area": "嵐山",
+  "category": [
+   "自然景觀",
+   "拍照"
+  ],
+  "lat": 35.017,
+  "lng": 135.6713,
+  "duration_min": 40,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "早晨",
+  "description": "高聳竹林夾道而成的小徑，風吹竹葉沙沙作響。",
+  "tip": "8 點前抵達才能拍到少人潮的畫面。"
+ },
+ {
+  "id": "tenryuji",
+  "name": "天龍寺",
+  "name_ja": "天龍寺",
+  "area": "嵐山",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 35.0158,
+  "lng": 135.6738,
+  "duration_min": 60,
+  "price_jpy": 500,
+  "open": "08:30",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "世界遺產，曹源池庭園借景嵐山，北門直通竹林。",
+  "tip": "從北門出來即是竹林小徑。"
+ },
+ {
+  "id": "togetsukyo",
+  "name": "渡月橋",
+  "name_ja": "渡月橋",
+  "area": "嵐山",
+  "category": [
+   "自然景觀",
+   "拍照"
+  ],
+  "lat": 35.013,
+  "lng": 135.6778,
+  "duration_min": 30,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "下午",
+  "description": "橫跨桂川的木造大橋，與嵐山四季景色交織成畫。",
+  "tip": "橋邊可租船遊桂川。"
+ },
+ {
+  "id": "iwatayama",
+  "name": "嵐山岩田山猴子公園",
+  "name_ja": "嵐山モンキーパークいわたやま",
+  "area": "嵐山",
+  "category": [
+   "自然景觀",
+   "親子"
+  ],
+  "lat": 35.0098,
+  "lng": 135.677,
+  "duration_min": 75,
+  "price_jpy": 800,
+  "open": "09:00",
+  "close": "16:00",
+  "best_time": "上午",
+  "description": "登山約 20 分鐘可近距離觀察野生日本獼猴並俯瞰市區。",
+  "tip": "需爬坡，行動不便者請斟酌。"
+ },
+ {
+  "id": "nishiki",
+  "name": "錦市場",
+  "name_ja": "錦市場",
+  "area": "河原町",
+  "category": [
+   "美食",
+   "購物"
+  ],
+  "lat": 35.005,
+  "lng": 135.7649,
+  "duration_min": 60,
+  "price_jpy": 2000,
+  "open": "10:00",
+  "close": "17:00",
+  "best_time": "中午",
+  "description": "有「京都廚房」之稱的 400 公尺商店街，可邊走邊吃。",
+  "tip": "部分店家禁止邊走邊吃，請在店前食用。"
+ },
+ {
+  "id": "kawaramachi",
+  "name": "河原町・新京極商店街",
+  "name_ja": "新京極商店街",
+  "area": "河原町",
+  "category": [
+   "購物",
+   "美食"
+  ],
+  "lat": 35.006,
+  "lng": 135.768,
+  "duration_min": 90,
+  "price_jpy": 0,
+  "open": "10:00",
+  "close": "21:00",
+  "best_time": "傍晚",
+  "description": "京都最熱鬧的購物區，藥妝、服飾、百貨與雜貨集中。",
+  "tip": "雨天也能逛的有頂商店街。"
+ },
+ {
+  "id": "pontocho",
+  "name": "先斗町",
+  "name_ja": "先斗町",
+  "area": "河原町",
+  "category": [
+   "美食",
+   "歷史文化"
+  ],
+  "lat": 35.0058,
+  "lng": 135.771,
+  "duration_min": 90,
+  "price_jpy": 5000,
+  "open": "17:00",
+  "close": "23:00",
+  "best_time": "晚上",
+  "description": "鴨川旁狹長石板巷，夏季可在川床享用晚餐。",
+  "tip": "熱門餐廳建議事先訂位。"
+ },
+ {
+  "id": "nijo",
+  "name": "二條城",
+  "name_ja": "元離宮二条城",
+  "area": "二條",
+  "category": [
+   "歷史文化"
+  ],
+  "lat": 35.0142,
+  "lng": 135.7481,
+  "duration_min": 90,
+  "price_jpy": 1300,
+  "open": "08:45",
+  "close": "16:00",
+  "best_time": "上午",
+  "description": "德川家康建造的將軍居城，二之丸御殿的「鶯聲走廊」踩上去會發出鳥鳴聲。",
+  "tip": "最後入城 16:00，週二多為公休（依官方公告）。"
+ },
+ {
+  "id": "gosho",
+  "name": "京都御所",
+  "name_ja": "京都御所",
+  "area": "御所",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 35.0254,
+  "lng": 135.7621,
+  "duration_min": 60,
+  "price_jpy": 0,
+  "open": "09:00",
+  "close": "16:00",
+  "best_time": "上午",
+  "description": "明治以前的天皇居所，周圍的京都御苑是市民休憩的大公園。",
+  "tip": "免費參觀，入口需安檢。"
+ },
+ {
+  "id": "ginkakuji",
+  "name": "銀閣寺",
+  "name_ja": "慈照寺",
+  "area": "左京",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 35.027,
+  "lng": 135.7982,
+  "duration_min": 60,
+  "price_jpy": 500,
+  "open": "08:30",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "以銀沙灘與向月台聞名，展現東山文化侘寂之美。",
+  "tip": "參觀後可沿哲學之道南下。"
+ },
+ {
+  "id": "philosophers_path",
+  "name": "哲學之道",
+  "name_ja": "哲学の道",
+  "area": "左京",
+  "category": [
+   "自然景觀",
+   "拍照"
+  ],
+  "lat": 35.023,
+  "lng": 135.7948,
+  "duration_min": 50,
+  "price_jpy": 0,
+  "open": "00:00",
+  "close": "23:59",
+  "best_time": "上午",
+  "description": "沿琵琶湖疏水而建的散步道，春櫻秋楓景色宜人。",
+  "tip": "全長約 2 公里，可串聯銀閣寺與南禪寺。"
+ },
+ {
+  "id": "nanzenji",
+  "name": "南禪寺",
+  "name_ja": "南禅寺",
+  "area": "左京",
+  "category": [
+   "歷史文化",
+   "自然景觀",
+   "拍照"
+  ],
+  "lat": 35.0113,
+  "lng": 135.7944,
+  "duration_min": 60,
+  "price_jpy": 600,
+  "open": "08:40",
+  "close": "17:00",
+  "best_time": "下午",
+  "description": "禪宗名剎，紅磚水路閣是熱門取景地點。",
+  "tip": "水路閣免費參觀，三門需購票。"
+ },
+ {
+  "id": "heian",
+  "name": "平安神宮",
+  "name_ja": "平安神宮",
+  "area": "岡崎",
+  "category": [
+   "歷史文化",
+   "拍照"
+  ],
+  "lat": 35.016,
+  "lng": 135.7824,
+  "duration_min": 45,
+  "price_jpy": 0,
+  "open": "06:00",
+  "close": "17:30",
+  "best_time": "下午",
+  "description": "朱紅色巨大鳥居與仿平安京宮殿的社殿。",
+  "tip": "神苑庭園需另購票。"
+ },
+ {
+  "id": "sanjusangendo",
+  "name": "三十三間堂",
+  "name_ja": "蓮華王院",
+  "area": "東山",
+  "category": [
+   "歷史文化"
+  ],
+  "lat": 34.9879,
+  "lng": 135.7718,
+  "duration_min": 50,
+  "price_jpy": 600,
+  "open": "09:00",
+  "close": "17:00",
+  "best_time": "下午",
+  "description": "長約 120 公尺的本堂內供奉 1001 尊千手觀音像。",
+  "tip": "堂內禁止拍照。"
+ },
+ {
+  "id": "tofukuji",
+  "name": "東福寺",
+  "name_ja": "東福寺",
+  "area": "伏見",
+  "category": [
+   "歷史文化",
+   "自然景觀"
+  ],
+  "lat": 34.9768,
+  "lng": 135.774,
+  "duration_min": 60,
+  "price_jpy": 600,
+  "open": "09:00",
+  "close": "16:00",
+  "best_time": "上午",
+  "description": "通天橋楓景是京都賞楓第一名所。",
+  "tip": "與伏見稻荷同在京阪/JR 沿線，可安排同日。"
+ },
+ {
+  "id": "kyoto_tower",
+  "name": "京都塔",
+  "name_ja": "京都タワー",
+  "area": "京都車站",
+  "category": [
+   "拍照",
+   "親子"
+  ],
+  "lat": 34.9875,
+  "lng": 135.7594,
+  "duration_min": 40,
+  "price_jpy": 900,
+  "open": "10:00",
+  "close": "21:00",
+  "best_time": "晚上",
+  "description": "京都車站前的地標，展望台可 360 度眺望夜景。",
+  "tip": "適合抵達日或離開日的傍晚。"
+ },
+ {
+  "id": "kyoto_station",
+  "name": "京都車站大樓・伊勢丹",
+  "name_ja": "京都駅ビル",
+  "area": "京都車站",
+  "category": [
+   "購物",
+   "美食"
+  ],
+  "lat": 34.9858,
+  "lng": 135.7588,
+  "duration_min": 90,
+  "price_jpy": 0,
+  "open": "10:00",
+  "close": "20:00",
+  "best_time": "傍晚",
+  "description": "結合百貨、拉麵小路與伴手禮街的大型車站建築。",
+  "tip": "10 樓拉麵小路集合各地名店。"
+ },
+ {
+  "id": "railway_museum",
+  "name": "京都鐵道博物館",
+  "name_ja": "京都鉄道博物館",
+  "area": "京都車站",
+  "category": [
+   "親子",
+   "歷史文化"
+  ],
+  "lat": 34.9871,
+  "lng": 135.7428,
+  "duration_min": 120,
+  "price_jpy": 1500,
+  "open": "10:00",
+  "close": "17:00",
+  "best_time": "上午",
+  "description": "日本最大級鐵道博物館，可近距離看蒸汽火車與新幹線。",
+  "tip": "週三多為休館日（依官方公告）。"
+ },
+ {
+  "id": "aquarium",
+  "name": "京都水族館",
+  "name_ja": "京都水族館",
+  "area": "京都車站",
+  "category": [
+   "親子"
+  ],
+  "lat": 34.9875,
+  "lng": 135.7464,
+  "duration_min": 100,
+  "price_jpy": 2400,
+  "open": "10:00",
+  "close": "18:00",
+  "best_time": "下午",
+  "description": "以內陸型水族館為特色，可看大山椒魚與海豚表演。",
+  "tip": "與鐵道博物館同在梅小路公園，適合親子一日遊。"
+ },
+ {
+  "id": "kifune",
+  "name": "貴船神社",
+  "name_ja": "貴船神社",
+  "area": "貴船",
+  "category": [
+   "自然景觀",
+   "歷史文化",
+   "拍照"
+  ],
+  "lat": 35.1216,
+  "lng": 135.7628,
+  "duration_min": 90,
+  "price_jpy": 0,
+  "open": "06:00",
+  "close": "20:00",
+  "best_time": "下午",
+  "description": "山間的水神神社，石階兩旁的紅燈籠是熱門景點。",
+  "tip": "距市區較遠，搭叡山電車單程約 1 小時。"
+ },
+ {
+  "id": "uji_byodoin",
+  "name": "宇治平等院",
+  "name_ja": "平等院",
+  "area": "宇治",
+  "category": [
+   "歷史文化",
+   "美食"
+  ],
+  "lat": 34.8893,
+  "lng": 135.8077,
+  "duration_min": 90,
+  "price_jpy": 700,
+  "open": "08:30",
+  "close": "17:30",
+  "best_time": "上午",
+  "description": "十圓硬幣上的鳳凰堂，周邊是宇治抹茶老店聚集地。",
+  "tip": "距京都車站搭 JR 約 25 分鐘。"
+ },
+ {
+  "id": "food_ramen",
+  "name": "第一旭 本店（拉麵）",
+  "name_ja": "本家 第一旭",
+  "area": "京都車站",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 34.9869,
+  "lng": 135.7625,
+  "duration_min": 50,
+  "price_jpy": 1100,
+  "open": "06:00",
+  "close": "01:00",
+  "best_time": "中午",
+  "description": "京都在地醬油豚骨拉麵老店，營業時間長。",
+  "tip": "排隊人潮多，避開正午尖峰。"
+ },
+ {
+  "id": "food_yudofu",
+  "name": "嵐山湯豆腐料理",
+  "name_ja": "湯豆腐",
+  "area": "嵐山",
+  "category": [
+   "美食",
+   "歷史文化"
+  ],
+  "meal": true,
+  "lat": 35.015,
+  "lng": 135.676,
+  "duration_min": 60,
+  "price_jpy": 3500,
+  "open": "11:00",
+  "close": "17:00",
+  "best_time": "中午",
+  "description": "以嵐山名水製作的湯豆腐套餐，是京都寺院料理代表。",
+  "tip": "天龍寺周邊有多家選擇。"
+ },
+ {
+  "id": "food_obanzai",
+  "name": "錦市場周邊京都家常菜（おばんざい）",
+  "name_ja": "おばんざい",
+  "area": "河原町",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 35.0045,
+  "lng": 135.764,
+  "duration_min": 60,
+  "price_jpy": 1800,
+  "open": "11:00",
+  "close": "21:00",
+  "best_time": "中午",
+  "description": "以京野菜製作的京都傳統家常菜定食。",
+  "tip": "午間套餐 CP 值高。"
+ },
+ {
+  "id": "food_sushi_dinner",
+  "name": "四條河原町居酒屋・壽司",
+  "name_ja": "居酒屋",
+  "area": "河原町",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 35.0038,
+  "lng": 135.769,
+  "duration_min": 80,
+  "price_jpy": 4000,
+  "open": "17:00",
+  "close": "23:00",
+  "best_time": "晚上",
+  "description": "河原町一帶有大量居酒屋與迴轉壽司，晚餐選擇多。",
+  "tip": "週末晚餐建議先排隊或線上訂位。"
+ },
+ {
+  "id": "food_gion_kaiseki",
+  "name": "祇園京料理",
+  "name_ja": "京料理",
+  "area": "祇園",
+  "category": [
+   "美食",
+   "歷史文化"
+  ],
+  "meal": true,
+  "lat": 35.003,
+  "lng": 135.776,
+  "duration_min": 90,
+  "price_jpy": 8000,
+  "open": "17:30",
+  "close": "22:00",
+  "best_time": "晚上",
+  "description": "祇園一帶的京懷石料理，體驗季節食材與精緻擺盤。",
+  "tip": "價位較高，需預約。"
+ },
+ {
+  "id": "dessert_matcha",
+  "name": "祇園抹茶甜點（辻利／茶寮）",
+  "name_ja": "抹茶スイーツ",
+  "area": "祇園",
+  "category": [
+   "美食",
+   "甜點"
+  ],
+  "meal": false,
+  "lat": 35.0037,
+  "lng": 135.7745,
+  "duration_min": 45,
+  "price_jpy": 1600,
+  "open": "10:00",
+  "close": "21:00",
+  "best_time": "下午",
+  "description": "以宇治抹茶製作的芭菲、蕨餅等甜點。",
+  "tip": "熱門甜點店下午常需排隊。"
+ },
+ {
+  "id": "dessert_arabica",
+  "name": "% ARABICA 嵐山（咖啡）",
+  "name_ja": "% ARABICA 京都嵐山",
+  "area": "嵐山",
+  "category": [
+   "美食",
+   "甜點",
+   "拍照"
+  ],
+  "meal": false,
+  "lat": 35.0127,
+  "lng": 135.6772,
+  "duration_min": 30,
+  "price_jpy": 700,
+  "open": "09:00",
+  "close": "18:00",
+  "best_time": "上午",
+  "description": "面向桂川與渡月橋的人氣咖啡店。",
+  "tip": "外帶在河岸邊喝也很愜意。"
+ },
+ {
+  "id": "dessert_warabi",
+  "name": "東山蕨餅・和菓子店",
+  "name_ja": "わらび餅",
+  "area": "東山",
+  "category": [
+   "美食",
+   "甜點"
+  ],
+  "meal": false,
+  "lat": 34.9975,
+  "lng": 135.7798,
+  "duration_min": 30,
+  "price_jpy": 900,
+  "open": "10:00",
+  "close": "18:00",
+  "best_time": "下午",
+  "description": "清水寺參道上的和菓子店，可品嚐現做蕨餅與抹茶。",
+  "tip": "適合作為走坡道後的休息點。"
+ },
+ {
+  "id": "dessert_kamogawa",
+  "name": "鴨川河畔咖啡廳",
+  "name_ja": "鴨川カフェ",
+  "area": "河原町",
+  "category": [
+   "甜點",
+   "美食"
+  ],
+  "meal": false,
+  "lat": 35.0085,
+  "lng": 135.7712,
+  "duration_min": 40,
+  "price_jpy": 1000,
+  "open": "11:00",
+  "close": "21:00",
+  "best_time": "下午",
+  "description": "可眺望鴨川的咖啡廳，提供蛋糕與手沖咖啡。",
+  "tip": "傍晚的鴨川景色最漂亮。"
+ },
+ {
+  "id": "food_inari_udon",
+  "name": "伏見稻荷參道狐狸烏龍麵",
+  "name_ja": "きつねうどん",
+  "area": "伏見",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 34.9675,
+  "lng": 135.7705,
+  "duration_min": 45,
+  "price_jpy": 1000,
+  "open": "10:00",
+  "close": "17:00",
+  "best_time": "中午",
+  "description": "稻荷神社參道上的老店，招牌是甜豆皮狐狸烏龍麵與稻荷壽司。",
+  "tip": "參道上也有烤麻雀等特色小吃。"
+ },
+ {
+  "id": "food_nanzenji_tofu",
+  "name": "南禪寺順正湯豆腐",
+  "name_ja": "南禅寺 順正",
+  "area": "左京",
+  "category": [
+   "美食",
+   "歷史文化"
+  ],
+  "meal": true,
+  "lat": 35.0105,
+  "lng": 135.7905,
+  "duration_min": 70,
+  "price_jpy": 3300,
+  "open": "11:00",
+  "close": "21:00",
+  "best_time": "中午",
+  "description": "南禪寺門前的湯豆腐名店，可在日式庭園中用餐。",
+  "tip": "午餐時段人多，建議 11 點開門即入店。"
+ },
+ {
+  "id": "food_kitano_lunch",
+  "name": "北野天滿宮周邊京料理午餐",
+  "name_ja": "上七軒 ランチ",
+  "area": "北山",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 35.029,
+  "lng": 135.74,
+  "duration_min": 60,
+  "price_jpy": 2200,
+  "open": "11:00",
+  "close": "16:00",
+  "best_time": "中午",
+  "description": "上七軒花街一帶的京料理與蕎麥麵午餐。",
+  "tip": "上七軒是京都最古老的花街，可順道散步。"
+ },
+ {
+  "id": "food_station_dinner",
+  "name": "京都車站拉麵小路・餐廳街",
+  "name_ja": "京都拉麺小路",
+  "area": "京都車站",
+  "category": [
+   "美食"
+  ],
+  "meal": true,
+  "lat": 34.9853,
+  "lng": 135.759,
+  "duration_min": 60,
+  "price_jpy": 1500,
+  "open": "11:00",
+  "close": "22:00",
+  "best_time": "晚上",
+  "description": "車站大樓 10 樓集合日本各地拉麵名店，旁邊還有多樣餐廳。",
+  "tip": "晚餐尖峰需排隊，可利用券售機先買票。"
+ }
+]
